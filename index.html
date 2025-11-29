@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Analyzer - Singularium Internship</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .hero-text {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .tech-badge {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin: 0.25rem;
+            display: inline-block;
+        }
+        .demo-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .priority-demo {
+            border-left: 4px solid;
+            padding-left: 1rem;
+            margin: 0.5rem 0;
+        }
+        .priority-high { border-left-color: #ef4444; }
+        .priority-medium { border-left-color: #f59e0b; }
+        .priority-low { border-left-color: #10b981; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glass-effect fixed w-full top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-tasks text-white text-2xl"></i>
+                    <span class="text-white text-xl font-bold">Smart Task Analyzer</span>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#features" class="text-white hover:text-blue-200 transition">Features</a>
+                    <a href="#demo" class="text-white hover:text-blue-200 transition">Demo</a>
+                    <a href="#tech" class="text-white hover:text-blue-200 transition">Technology</a>
+                    <a href="task_analyzer/" class="bg-white text-purple-600 px-4 py-2 rounded-full font-semibold hover:bg-gray-100 transition">Launch App</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 px-6">
+        <div class="container mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">
+                Smart Task
+                <span class="hero-text">Analyzer</span>
+            </h1>
+            <p class="text-xl text-white mb-8 max-w-3xl mx-auto">
+                An intelligent task management system that uses advanced algorithms to prioritize your tasks 
+                based on urgency, importance, effort, and dependencies. Built for the Singularium internship assessment.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="task_analyzer/" class="bg-white text-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition transform hover:scale-105">
+                    <i class="fas fa-rocket mr-2"></i>Launch Application
+                </a>
+                <a href="#demo" class="glass-effect text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-purple-600 transition">
+                    <i class="fas fa-play mr-2"></i>See Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-white text-center mb-12">Core Features</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass-effect rounded-2xl p-6 feature-card">
+                    <div class="text-white text-4xl mb-4">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-white text-xl font-bold mb-3">Smart Prioritization</h3>
+                    <p class="text-gray-200">Advanced algorithm that considers urgency, importance, effort, and dependencies to calculate optimal task priority scores.</p>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-6 feature-card">
+                    <div class="text-white text-4xl mb-4">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="text-white text-xl font-bold mb-3">Multiple Strategies</h3>
+                    <p class="text-gray-200">Choose from Smart Balance, Fastest Wins, High Impact, or Deadline Driven sorting strategies based on your needs.</p>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-6 feature-card">
+                    <div class="text-white text-4xl mb-4">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="text-white text-xl font-bold mb-3">Dependency Management</h3>
+                    <p class="text-gray-200">Automatically detects circular dependencies and prioritizes tasks that block other tasks from completion.</p>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-6 feature-card">
+                    <div class="text-white text-4xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-white text-xl font-bold mb-3">Daily Suggestions</h3>
+                    <p class="text-gray-200">Get intelligent recommendations for the top 3 tasks you should focus on today, with explanations for each choice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="py-16 px-6">
+        <div class="container mx-auto">
+            <div class="demo-section">
+                <h2 class="text-4xl font-bold text-gray-800 text-center mb-8">How It Works</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">
+                            <i class="fas fa-tasks mr-2 text-blue-600"></i>Task Input
+                        </h3>
+                        <p class="text-gray-600 mb-4">Add tasks individually or import via JSON with all relevant details:</p>
+                        <div class="bg-gray-100 rounded-lg p-4 text-sm">
+                            <div class="font-mono">
+                                {<br>
+                                &nbsp;&nbsp;"title": "Fix login bug",<br>
+                                &nbsp;&nbsp;"due_date": "2025-11-30",<br>
+                                &nbsp;&nbsp;"estimated_hours": 3,<br>
+                                &nbsp;&nbsp;"importance": 8,<br>
+                                &nbsp;&nbsp;"dependencies": []<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">
+                            <i class="fas fa-chart-line mr-2 text-green-600"></i>Priority Scoring
+                        </h3>
+                        <p class="text-gray-600 mb-4">Each task receives a priority score based on multiple factors:</p>
+                        <div class="space-y-2">
+                            <div class="priority-demo priority-high">
+                                <strong>High Priority (0.8+)</strong><br>
+                                <small>Critical bugs, urgent deadlines</small>
+                            </div>
+                            <div class="priority-demo priority-medium">
+                                <strong>Medium Priority (0.4-0.8)</strong><br>
+                                <small>Important tasks with reasonable deadlines</small>
+                            </div>
+                            <div class="priority-demo priority-low">
+                                <strong>Low Priority (< 0.4)</strong><br>
+                                <small>Nice-to-have features, distant deadlines</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center">
+                    <a href="task_analyzer/" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">
+                        <i class="fas fa-play mr-2"></i>Try the Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech" class="py-16 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-white text-center mb-12">Technology Stack</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-effect rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold text-white mb-6">
+                        <i class="fas fa-server mr-2"></i>Backend
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="tech-badge">Django 5.1</div>
+                        <div class="tech-badge">Django REST Framework</div>
+                        <div class="tech-badge">Python 3</div>
+                        <div class="tech-badge">SQLite</div>
+                    </div>
+                    <p class="text-gray-200 mt-4">Robust API backend with intelligent task prioritization algorithms and dependency management.</p>
+                </div>
+                
+                <div class="glass-effect rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold text-white mb-6">
+                        <i class="fas fa-desktop mr-2"></i>Frontend
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="tech-badge">HTML5/CSS3</div>
+                        <div class="tech-badge">JavaScript ES6+</div>
+                        <div class="tech-badge">Tailwind CSS</div>
+                        <div class="tech-badge">Font Awesome</div>
+                    </div>
+                    <p class="text-gray-200 mt-4">Modern, responsive interface with real-time task management and visual priority indicators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithm Details -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto">
+            <div class="demo-section">
+                <h2 class="text-4xl font-bold text-gray-800 text-center mb-8">Smart Algorithm</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Priority Factors</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-blue-500 rounded mr-3"></div>
+                                <span><strong>Urgency (35%)</strong> - Based on due date proximity</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-green-500 rounded mr-3"></div>
+                                <span><strong>Importance (30%)</strong> - User-provided rating</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-purple-500 rounded mr-3"></div>
+                                <span><strong>Dependencies (20%)</strong> - Tasks blocking others</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-orange-500 rounded mr-3"></div>
+                                <span><strong>Effort (15%)</strong> - Quick wins prioritized</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Key Features</h3>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Circular dependency detection</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Past due task handling</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Configurable sorting strategies</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Detailed score explanations</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Real-time validation</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Responsive design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6">
+        <div class="container mx-auto text-center">
+            <div class="glass-effect rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-white mb-4">Ready to Optimize Your Tasks?</h3>
+                <p class="text-gray-200 mb-6">Experience intelligent task prioritization with our Smart Task Analyzer</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="task_analyzer/" class="bg-white text-purple-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition">
+                        <i class="fas fa-rocket mr-2"></i>Launch Application
+                    </a>
+                    <a href="README.md" class="glass-effect text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-purple-600 transition">
+                        <i class="fas fa-book mr-2"></i>View Documentation
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-gray-300">
+                <p>Built for Singularium Internship Assessment | Smart Task Analyzer 2025</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -48,8 +48,8 @@ A sophisticated task management system that intelligently scores and prioritizes
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd smart-task-analyzer
+   git clone https://github.com/RitobrataK/Smart-Task-Analyzer
+   cd Smart-Task-Analyzer
    ```
 
 2. **Install dependencies**:
